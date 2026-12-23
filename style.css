@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+*{box-sizing:border-box}
+:root{--gold:#e8bd80;--cream:#fff0bd;--text:#fff8f1}
+body{margin:0;min-height:100vh;color:var(--text);font-family:'DM Sans',Arial,sans-serif;background:radial-gradient(ellipse at 50% 45%,#542334 0%,#351522 47%,#210d17 100%)}
+.page{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px 14px}
+.landing-card{width:300px;min-height:636px;padding:21px 17px 23px;text-align:center;border:1px solid rgba(226,193,146,.34);border-radius:21px;background:linear-gradient(155deg,rgba(58,25,39,.97),rgba(48,19,32,.99));box-shadow:0 18px 55px rgba(0,0,0,.22)}
+.profile-frame{width:120px;height:120px;margin:0 auto 21px;padding:3px;border:2px solid #d9b36f;border-radius:50%;background:#29131d;overflow:hidden;box-shadow:0 0 0 2px rgba(238,205,145,.15)}
+.profile-frame img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 30%;border-radius:50%}
+.eyebrow{margin:0 0 17px;color:#e7bf86;font-size:7px;font-weight:700;letter-spacing:2px}
+h1{margin:0;color:#fffaf6;font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:600;line-height:1.08;letter-spacing:-.6px}
+.subtitle{margin:8px 0 13px;color:#e7bd88;font-family:'Playfair Display',Georgia,serif;font-size:19px;font-style:italic;line-height:1.2}
+.intro{max-width:260px;margin:0 auto 17px;color:#f0e5e4;font-size:9px;line-height:1.85}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+.feature{height:55px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid rgba(222,190,154,.35);border-radius:11px;background:rgba(255,255,255,.012)}
+.feature span{color:#e4c18b;font-size:16px;line-height:1}
+.feature strong{color:#fff5ed;font-size:6.5px;font-weight:600;white-space:nowrap}
+.telegram-button{min-height:43px;width:100%;padding:0 12px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:24px;background:linear-gradient(100deg,#ffe9a8,#e7a74e);box-shadow:0 5px 18px rgba(221,159,76,.14);color:#311622;text-decoration:none;font-size:10px;font-weight:700;transition:transform .18s ease}
+.telegram-button:hover{transform:translateY(-2px)}
+.telegram-button span{font-size:14px}.telegram-button b{font-size:14px;font-weight:500}
+.divider{height:1px;margin:12px 0 16px;background:linear-gradient(90deg,transparent,rgba(224,190,148,.38),transparent)}
+.disclaimer,.privacy-note{margin:0;color:#d9c7c5;font-size:7px;line-height:1.7}
+.privacy-note{margin-top:8px}
+.secure{margin-top:12px;color:#e8c47e;font-size:8px;font-weight:700}
+.privacy-link{display:inline-block;margin-top:7px;color:#e5c4a6;font-size:7px;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:480px){
+ .page{min-height:100svh;align-items:flex-start;padding:16px 12px}
+ .landing-card{width:100%;max-width:430px;min-height:0;margin:0 auto;padding:26px 19px 27px;border-radius:22px}
+ .profile-frame{width:120px;height:120px;margin-bottom:23px}
+ .eyebrow{margin-bottom:19px;font-size:8px;letter-spacing:2.1px}
+ h1{font-size:clamp(38px,10vw,48px)}
+ .subtitle{font-size:clamp(21px,5.8vw,26px);margin:10px 0 16px}
+ .intro{max-width:340px;margin-bottom:20px;font-size:12px;line-height:1.8}
+ .features{gap:7px;margin-bottom:18px}
+ .feature{height:68px;border-radius:12px;gap:7px}
+ .feature span{font-size:20px}
+ .feature strong{font-size:clamp(7px,2vw,9px)}
+ .telegram-button{min-height:52px;font-size:13px;gap:10px}
+ .telegram-button span,.telegram-button b{font-size:17px}
+ .divider{margin:15px 0 18px}
+ .disclaimer,.privacy-note{font-size:9px;line-height:1.7}
+ .secure{margin-top:15px;font-size:10px}
+ .privacy-link{margin-top:8px;font-size:9px}
+ .academy-title {
+  font-size: clamp(17px, 5vw, 22px);
+  white-space: nowrap;
+  letter-spacing: -0.8px;
+}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+.academy-title {
+  font-size: 23px;
+  white-space: nowrap;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
